@@ -25,11 +25,11 @@ int main(void) {
     char grade = 'A';
     bool ready = true;
 
-    printf("age: %d\\n", age);
-    printf("rate: %.2f\\n", rate);
-    printf("price: %.2f\\n", price);
-    printf("grade: %c\\n", grade);
-    printf("ready: %d\\n", ready);
+    printf("age: %d\n", age);
+    printf("rate: %.2f\n", rate);
+    printf("price: %.2f\n", price);
+    printf("grade: %c\n", grade);
+    printf("ready: %d\n", ready);
     return 0;
 }
 ```
@@ -44,7 +44,7 @@ C does not have a built-in string type. A string is an array of characters endin
 
 int main(void) {
     char language[] = "C";
-    printf("%s has %zu character(s)\\n", language, strlen(language));
+    printf("%s has %zu character(s)\n", language, strlen(language));
     return 0;
 }
 ```
@@ -71,7 +71,7 @@ int main(void) {
     size_t count = sizeof scores / sizeof scores[0];
 
     for (size_t i = 0; i < count; i++) {
-        printf("%d\\n", scores[i]);
+        printf("%d\n", scores[i]);
     }
     return 0;
 }
@@ -92,7 +92,7 @@ struct Student {
 
 int main(void) {
     struct Student student = {"Alex", 1001, 91.5};
-    printf("%s: %d, %.1f\\n",
+    printf("%s: %d, %.1f\n",
            student.name, student.student_id, student.grade);
     return 0;
 }
@@ -109,12 +109,12 @@ if (score >= 70) {
 }
 
 for (int i = 0; i < 3; i++) {
-    printf("%d\\n", i);
+    printf("%d\n", i);
 }
 
 int count = 3;
 while (count > 0) {
-    printf("%d\\n", count);
+    printf("%d\n", count);
     count--;
 }
 ```
@@ -127,7 +127,7 @@ int add(int first, int second) {
 }
 ```
 
-Call it from `main`: `printf("%d\\n", add(4, 6));`.
+Call it from `main`: `printf("%d\n", add(4, 6));`.
 
 ## 7. How to compile and run
 
