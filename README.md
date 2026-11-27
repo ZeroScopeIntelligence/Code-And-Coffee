@@ -14,6 +14,10 @@ A hands-on programming learning repository. Learn the fundamentals, practice wit
 
 Each language is organized into Beginner, Intermediate, Advanced, and Projects sections. Start with the beginner lessons, practice the concepts, and then try the projects.
 
+## Cybersecurity projects
+
+Each language's Projects section now includes a defensive cybersecurity exercise. Topics include offline log review, password-policy feedback using fictional samples, file integrity verification, configuration auditing, and read-only Windows security reporting. Projects include instructions and starter code so you can learn by building.
+
 ## Practice
 
 Explore the [Challenges](Challenges/README.md), shared [Projects](Projects/README.md), and [Resources](Resources/README.md).
