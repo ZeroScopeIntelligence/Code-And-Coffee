@@ -1,6 +1,6 @@
 # Project 3: Quiz Game
 
-<text>Difficulty: Beginner</text>
+**Difficulty: Beginner**
 
 ## Goal
 Create a short quiz that asks questions, checks the user's answers, and keeps track of a score.
