@@ -14,8 +14,8 @@ public class main {
             System.out.println("1. Check Balance");
             System.out.println("2. Deposit Money");
             System.out.println("3. Withdraw Money");
-            System.out.println("4. Current Balance");
-            System.out.println("5. Exit");
+            System.out.println("4. Exit");
+            
 
             int choice = scanner.nextInt();
 
@@ -49,7 +49,7 @@ public class main {
                     }
                     break;
 
-                case 5:
+                case 4:
                     running = false;
                     System.out.println("Thank you for using the Banking System.");
                     break;
