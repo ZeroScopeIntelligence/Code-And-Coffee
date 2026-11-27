@@ -1,6 +1,6 @@
 # Project 1: Personal Greeting Program
 
-<text>Difficulty: Beginner</text>
+**Difficulty: Beginner**
 
 ## Goal
 Create a program that asks the user for their name and then prints a personalized greeting.
