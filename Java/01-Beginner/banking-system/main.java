@@ -29,10 +29,23 @@ public class main {
                     System.out.print("Enter Deposit Amount:");
                     double Deposit = scanner.nextDouble();
                     if (Deposit > 0) {
-
                         balance += Deposit;
                         System.out.printf("Successfully deposited $%.2f%n", Deposit);
-                
+
+                    }   else
+                        System.out.println("Invalid amount. Please enter a positive number");
+                    
+                    
+                    {
+                        break;
+
+                    }
+                case 3:
+                    System.out.println("Enter withdrawl amount: ");
+                    double = withdrawAmount = scanner.nextDouble();
+                    if (withdrawAmount > balance) {
+                        System.out.println("Insufficient funds!");
+                    }else if (withdrawAmount <= 0) {
 
                     }
 
