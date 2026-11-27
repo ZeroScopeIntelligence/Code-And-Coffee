@@ -4,5 +4,5 @@
 name = input("What is your name?:\n")
 
 # TODO 2: Print a personalized greeting using the name.
-# Prints out name
+# Prints out name using f string 
 print(f"Hello {name} Welcome to Code and Coffee!")
