@@ -2,6 +2,10 @@
 
 Start learning Python with small, hands-on lessons. Each lesson explains the code, shows how to run it, and includes a short practice activity.
 
+## Projects
+
+- [Beginner Projects](Projects/README.md) — practice Python with guided challenges.
+
 ## Lessons
 
 1. [Hello World](01-hello-world.md) — display your first message in the terminal.
