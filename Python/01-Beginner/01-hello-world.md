@@ -16,7 +16,7 @@ print("Hello World")
 - The parentheses hold the value that you want print() to display.
 
 ## Create the program
-1. Create a file named hello_world.py.
+1. Create a file named hello_world.py or hello.py 
 2. Type the example code into the file.
 3. Save the file.
 4. Open a terminal in the folder where you saved it.
