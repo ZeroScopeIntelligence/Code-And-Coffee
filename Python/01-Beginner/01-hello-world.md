@@ -25,7 +25,7 @@ print("Hello World")
 Run this command:
 
 ~~~bash
-python hello_world.py
+python3 hello_world.py
 ~~~
 
 If your system uses the python3 command, run:
