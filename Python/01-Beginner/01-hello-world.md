@@ -3,7 +3,7 @@
 ## Goal
 Write and run your first Python program.
 
-## Your example
+## Example Code
 
 ~~~python
 print("Hello World")
