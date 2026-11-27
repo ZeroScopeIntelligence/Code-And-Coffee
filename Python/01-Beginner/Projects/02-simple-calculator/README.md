@@ -1,6 +1,6 @@
 # Project 2: Simple Calculator
 
-<text>Difficulty: Beginner</text>
+**Difficulty: Beginner**
 
 ## Goal
 Build a calculator that asks for two numbers and an operation, then displays the result.
