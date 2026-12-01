@@ -4,6 +4,10 @@ Learn relational database fundamentals and practice SQL with a local MySQL datab
 
 ## Learning path
 
+- [Beginner](Beginner/README.md) — database basics, setup, tables, CRUD, filtering, and sorting.
+- [Intermediate](Intermediate/README.md) — relationships, joins, aggregate queries, normalization, indexes, and transactions.
+- [Advanced](Advanced/README.md) — users and permissions, query performance, backups, transactions, and secure application practices.
+
 ### Beginner — Database fundamentals
 - Understand databases, tables, rows, columns, and data types.
 - Install MySQL Community Server and connect with MySQL Workbench or the MySQL command-line client.
@@ -53,8 +57,11 @@ Learn relational database fundamentals and practice SQL with a local MySQL datab
 MySQL/
 ├── README.md
 ├── Beginner/
+│   └── README.md
 ├── Intermediate/
+│   └── README.md
 ├── Advanced/
+│   └── README.md
 └── Projects/
 ```
 
