@@ -9,6 +9,7 @@ A hands-on programming learning repository. Learn the fundamentals, practice wit
 - [Java](Java/README.md) — object-oriented programming and application development.
 - [Rust](Rust/README.md) — modern systems programming.
 - [PowerShell](PowerShell/README.md) — command-line scripting and automation.
+- [MySQL](MySQL/README.md) — relational databases, SQL queries, table design, joins, and database security.
 
 ## Learning approach
 
